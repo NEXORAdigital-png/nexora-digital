@@ -1,0 +1,19 @@
+{
+  "name": "NEXORA Digital",
+  "short_name": "NEXORA",
+  "id": "./",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#141021",
+  "theme_color": "#141021",
+  "lang": "ru",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
